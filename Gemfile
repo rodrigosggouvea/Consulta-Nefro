@@ -1,6 +1,6 @@
 source 'http://rubygems.org'
 
-gem 'rails', '3.1.0'
+gem 'rails', '8.1.2'
 
 # gem 'sqlite3'
 gem 'pg'
@@ -9,8 +9,8 @@ gem 'devise'
 gem 'heroku'
 
 group :assets do
-  gem 'sass-rails', "  ~> 3.1.0"
-  gem 'coffee-rails', "~> 3.1.0"
+  gem 'sass-rails', "~> 6.0.0"
+  gem 'coffee-rails', "~> 5.0.0"
   gem 'uglifier'
 end
 
